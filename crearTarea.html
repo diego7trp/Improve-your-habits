@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crear Nueva Tarea | Mi Bienestar Digital</title>
+  <link rel="stylesheet" href="css/crearTarea.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Crear Nueva Tarea</h2>
+    <form action="procesar_tarea.php" method="POST">
+
+      <label for="titulo">Título:</label>
+      <input type="text" id="titulo" name="titulo" required>
+
+      <label for="descripcion">Descripción:</label>
+      <textarea id="descripcion" name="descripcion" rows="4"></textarea>
+
+      <label for="fecha_fin">Fecha de finalización:</label>
+      <input type="date" id="fecha_fin" name="fecha_fin" required>
+
+      <label for="prioridad">Prioridad:</label>
+      <select id="prioridad" name="prioridad" required>
+        <option value="">-- Selecciona --</option>
+        <option value="alta">Alta</option>
+        <option value="media">Media</option>
+        <option value="baja">Baja</option>
+      </select>
+
+      <label for="estado">Estado:</label>
+      <select id="estado" name="estado">
+        <option value="pendiente">Pendiente</option>
+        <option value="completada">Completada</option>
+        <option value="cancelada">Cancelada</option>
+      </select>
+
+      <!-- ID de usuario podría venir desde la sesión o estar oculto -->
+      <input type="hidden" name="id_usuario" value="1">
+
+      <button class="btn" type="submit">Guardar Tarea</button>
+      <div class="extra-links">
+        <p><a href="index.html">Volver al Inicio</a></p>
+      </div>
+
+
+    </form>
+  </div>
+
+</body>
+</html>

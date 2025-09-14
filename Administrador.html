@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrador o Especialista - Cambios de Hábitos</title>
+  <link rel="stylesheet" href="css/Administrador.css">
+</head>
+<body>
+  <div class="login-container">
+    <h2>🧑‍⚕️Acceso Administrador o Especialista🧑‍⚕️</h2>
+    <input type="text" id="usuario" placeholder="Usuario o correo electrónico">
+    <input type="password" id="contrasena" placeholder="Contraseña">
+    <button onclick="iniciarSesion()">Iniciar Sesión</button>
+    <div id="mensaje" class="error"></div>
+  </div>
+
+  <script>
+    const usuarios = [
+      { usuario: "admin1", correo: "admin1@gmail.com", contrasena: "habito123", rol: "admin" },
+      { usuario: "admin2", correo: "admin2@gmail.com", contrasena: "cambios456", rol: "admin" },
+      { usuario: "especialista1", correo: "esp1@gmail.com", contrasena: "bienestar789", rol: "especialista" },
+      { usuario: "especialista2", correo: "esp2@gmail.com", contrasena: "salud2024", rol: "especialista" }
+    ];
+
+    function iniciarSesion() {
+      const entrada = document.getElementById('usuario').value.trim();
+      const pass = document.getElementById('contrasena').value;
+      const mensaje = document.getElementById('mensaje');
+
+      const usuarioValido = usuarios.find(u => 
+        (u.usuario === entrada || u.correo === entrada) && u.contrasena === pass
+      );
+
+      if (usuarioValido) {
+        mensaje.style.color = 'green';
+        mensaje.innerText = "Acceso concedido. Bienvenido " + usuarioValido.usuario;
+
+        if (usuarioValido.rol === "admin") {
+          window.location.href = "admin_panel.html";
+        } else if (usuarioValido.rol === "especialista") {
+          window.location.href = "especialista.html";
+        }
+      } else {
+        mensaje.style.color = 'red';
+        mensaje.innerText = "Usuario/correo o contraseña incorrectos.";
+      }
+    }
+  </script>
+</body>
+</html>
+
+

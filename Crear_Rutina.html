@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Crear Rutina Personalizada</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #eef7ff;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background: white;
+      padding: 30px;
+      border-radius: 30px;
+      box-shadow: 0 4px 60px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 30px; /* Mas grande*/
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 20px; /* Más pequeño */
+  text-align: ;
+  color: #444;
+    }
+
+    .actividad-input {
+      margin-bottom: 15px;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin-top: 15px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    #rutinaLista {
+      margin-top: 20px;
+    }
+
+    li {
+      padding: 5px 0;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Crear Tu Rutina Personalizada</h1>
+
+   <h2>Escribe tu rutina favorita (Maximo 7) </h2>
+
+  <div class="actividad-input">
+    <input type="text" id="actividad" placeholder="Escribe una actividad...">
+  </div>
+
+  <button onclick="agregarActividad()">Agregar a la rutina</button>
+
+  <ul id="rutinaLista"></ul>
+
+  <a href="index.html">← Volver al inicio</a>
+</div>
+
+
+<script>
+  function agregarActividad() {
+    const input = document.getElementById('actividad');
+    const texto = input.value.trim();
+
+    if (texto !== '') {
+      const lista = document.getElementById('rutinaLista');
+      const nuevaActividad = document.createElement('li');
+      nuevaActividad.textContent = texto;
+      lista.appendChild(nuevaActividad);
+      input.value = '';
+    } else {
+      alert('Escribe una actividad antes de agregar.');
+    }
+  }
+</script>
+
+</body>
+</html>

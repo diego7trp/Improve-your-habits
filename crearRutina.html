@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Crear Rutina | Mi Bienestar Digital</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Crear Nueva Rutina</h2>
+
+    <form action="procesar_rutina.php" method="POST">
+      <label for="nombre">Nombre de la rutina:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="descripcion">Descripción:</label>
+      <textarea id="descripcion" name="descripcion" rows="4"></textarea>
+
+      <label for="frecuencia">Frecuencia:</label>
+      <select id="frecuencia" name="frecuencia">
+        <option value="Diaria">Diaria</option>
+        <option value="Semanal">Semanal</option>
+        <option value="Mensual">Mensual</option>
+      </select>
+
+      <label for="horario">Horario:</label>
+      <input type="time" id="horario" name="horario">
+
+      <label>
+        <input type="checkbox" id="notificaciones" name="notificaciones">
+        Activar notificaciones
+      </label>
+
+      <label for="habito">Hábito asociado:</label>
+      <select id="habito" name="id_habito">
+        <option value="">-- Selecciona un hábito --</option>
+        <option value="1">Dormir tarde</option>
+        <option value="2">Sedentarismo</option>
+        <option value="3">Consumo de azúcar</option>
+      </select>
+
+      <button class="btn" type="submit">Guardar Rutina</button>
+    </form>
+  </div>
+
+</body>
+</html>

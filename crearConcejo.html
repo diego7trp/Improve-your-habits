@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Crear Consejo | Mi Bienestar Digital</title>
+  <link rel="stylesheet" href="css/crearConcejo.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Crear Nuevo Consejo</h2>
+
+    <form action="procesar_consejo.php" method="POST">
+      <label for="titulo">Título del consejo:</label>
+      <input type="text" id="titulo" name="titulo" required>
+
+      <label for="descripcion">Descripción:</label>
+      <textarea id="descripcion" name="descripcion" placeholder="Escribe aquí tu consejo..." required></textarea>
+
+      <!-- Este campo normalmente vendría desde sesión -->
+      <input type="hidden" name="id_usuario" value="3"> <!-- Especialista ID -->
+
+      <button class="btn" type="submit">Publicar Consejo</button>
+      <div class="extra-links">
+        <p><a href="index.html">Volver al Inicio</a></p>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>

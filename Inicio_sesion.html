@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Iniciar Sesión - Control de Malos Hábitos</title>
+  <link rel="stylesheet" href="css/Inicio_sesion.css">
+</head>
+<body>
+
+  <div class="login-container">
+    <h2>Inicia Sesión 🧘</h2>
+    <form id="loginForm">
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" id="correo" name="correo" required>
+
+      <label for="contrasena">Contraseña:</label>
+      <input type="password" id="contrasena" name="contrasena" required>
+
+      <button type="submit">Ingresar</button>
+
+      <div class="extra-links">
+        <p><a href="500.html">¿Olvidaste tu contraseña?</a></p>
+        <p><a href="registros.html">¿No tienes cuenta? Regístrate</a></p>
+        <p><a href="index.html">Volver al Inicio</a></p>
+      </div>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(event) {
+      event.preventDefault(); // Evita que el formulario se envíe automáticamente
+
+      const correo = document.getElementById("correo").value;
+      const contrasena = document.getElementById("contrasena").value;
+
+      // Lista de usuarios válidos
+      const usuariosValidos = [
+        { correo: "ana.paciente@gmail.com", contrasena: "Ana12345" },
+        { correo: "juan.paciente@gmail.com", contrasena: "Juan2025" }
+      ];
+
+      // Verifica si el usuario existe
+      const usuarioEncontrado = usuariosValidos.find(usuario =>
+        usuario.correo === correo && usuario.contrasena === contrasena
+      );
+
+      if (usuarioEncontrado) {
+        // Redirige a la página del paciente
+        window.location.href = "Sesion.html";
+      } else {
+        alert("❌ Correo o contraseña incorrectos. Intenta nuevamente.");
+      }
+    });
+  </script>
+
+</body>
+</html>
+

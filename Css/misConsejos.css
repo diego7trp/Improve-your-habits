@@ -1,0 +1,75 @@
+   body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f3f4f6;
+      padding: 30px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #1f2937;
+      margin-bottom: 25px;
+    }
+
+    .consejos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #111827;
+    }
+
+    .card p {
+      color: #4b5563;
+      font-size: 15px;
+    }
+
+    .btn-group {
+      margin-top: 15px;
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn {
+      flex: 1;
+      padding: 8px;
+      font-size: 14px;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .btn-ver {
+      background-color: #3b82f6;
+    }
+
+    .btn-ver:hover {
+      background-color: #2563eb;
+    }
+
+    .btn-editar {
+      background-color: #f59e0b;
+    }
+
+    .btn-editar:hover {
+      background-color: #d97706;
+    }
+
+    .btn-eliminar {
+      background-color: #ef4444;
+    }
+
+    .btn-eliminar:hover {
+      background-color: #dc2626;
+    }

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestión de Hábitos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #e7f3f0;
+    }
+
+    header {
+      background-color: #4CAF50;
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+    }
+
+    .container {
+      padding: 30px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .habit-card {
+      background-color: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .habit-title {
+      font-size: 1.2em;
+      font-weight: bold;
+    }
+
+    .habit-desc {
+      color: #555;
+      margin: 10px 0;
+    }
+
+    .habit-actions {
+      margin-top: 10px;
+    }
+
+    .habit-actions button {
+      margin-right: 10px;
+      padding: 8px 14px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .completar {
+      background-color: #4CAF50;
+      color: white;
+    }
+
+    .editar {
+      background-color: #FFC107;
+      color: white;
+    }
+
+    .eliminar {
+      background-color: #F44336;
+      color: white;
+    }
+
+    .habit-actions button:hover {
+      opacity: 0.9;
+    }
+
+    .nuevo-habito {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .nuevo-habito input,
+    .nuevo-habito textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    .nuevo-habito button {
+      background-color: #2196F3;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .nuevo-habito button:hover {
+      background-color: #0d8bf2;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌱 Tus Hábitos Diarios</h1>
+    <p>Transforma tu vida un paso a la vez</p>
+  </header>
+
+  <div class="container">
+
+    <!-- Tarjetas de hábitos -->
+    <div class="habit-card">
+      <div class="habit-title">Beber 2 litros de agua 💧</div>
+      <div class="habit-desc">Hábito para mejorar la hidratación y el estado físico.</div>
+      <div class="habit-actions">
+        <button class="completar">Completar</button>
+        <button class="editar">Editar</button>
+        <button class="eliminar">Eliminar</button>
+      </div>
+    </div>
+
+    <div class="habit-card">
+      <div class="habit-title">Leer 20 minutos 📚</div>
+      <div class="habit-desc">Mejora tu concentración y expande tu conocimiento.</div>
+      <div class="habit-actions">
+        <button class="completar">Completar</button>
+        <button class="editar">Editar</button>
+        <button class="eliminar">Eliminar</button>
+      </div>
+    </div>
+
+    <!-- Formulario para agregar hábitos -->
+    <div class="nuevo-habito">
+      <h2>➕ Agregar nuevo hábito</h2>
+      <input type="text" placeholder="Nombre del hábito">
+      <textarea rows="3" placeholder="Descripción del hábito"></textarea>
+      <button>Agregar hábito</button>
+    </div>
+
+  </div>
+
+</body>
+</html>

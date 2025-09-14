@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f2f4f8;
+  display: flex;
+}
+
+/* Barra lateral */
+.sidebar {
+  width: 250px;
+  background-color: #0a0a0a;
+  height: 100vh;
+  padding: 20px;
+  color: white;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.sidebar a:hover {
+  color: #ffc107;
+}
+
+/* Contenido principal */
+.main-content {
+  flex-grow: 1;
+  padding: 30px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+.btn-yellow {
+  background-color: #f9ce1d;
+  color: black;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.btn-yellow:hover {
+  background-color: #e0ba11;
+}
+
+/* Tabla de usuarios */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #00796b;
+  color: white;
+}
+
+tr:hover {
+  background-color: #f9f9f9;
+}
+
+/* Botones de acciones */
+.acciones button {
+  margin-right: 5px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.ver {
+  background-color: #3498db;
+}
+
+.editar {
+  background-color: #f39c12;
+}
+
+.eliminar {
+  background-color: #e74c3c;
+}
